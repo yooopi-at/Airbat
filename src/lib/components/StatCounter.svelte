@@ -1,17 +1,33 @@
 <script lang="ts">
+	import { getLocale } from '#lib/paraglide/runtime.js';
+
 	type Props = {
 		value: number;
 		label: string;
 		prefix?: string;
 		suffix?: string;
 		decimals?: number;
+		class?: string;
 	};
 
-	let { value, label, prefix = '', suffix = '', decimals = 0 }: Props = $props();
+	let {
+		value,
+		label,
+		prefix = '',
+		suffix = '',
+		decimals = 0,
+		class: className = ''
+	}: Props = $props();
 
 	// Server render shows the final value, so the number is correct without JavaScript.
 	let shown = $state<number | undefined>();
-	const display = $derived((shown ?? value).toFixed(decimals));
+	const format = $derived(
+		new Intl.NumberFormat(getLocale(), {
+			minimumFractionDigits: decimals,
+			maximumFractionDigits: decimals
+		})
+	);
+	const display = $derived(format.format(shown ?? value));
 
 	function countUp(node: HTMLElement) {
 		if (
@@ -45,7 +61,7 @@
 	}
 </script>
 
-<div class="flex flex-col gap-2" {@attach countUp}>
+<div class="flex flex-col gap-2 {className}" {@attach countUp}>
 	<dt class="text-sm text-paper/60">{label}</dt>
 	<dd class="order-first font-display text-4xl font-semibold text-paper tabular-nums sm:text-5xl">
 		{prefix}{display}<span class="text-lime">{suffix}</span>

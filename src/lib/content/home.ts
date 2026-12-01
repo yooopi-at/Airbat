@@ -10,18 +10,19 @@ export type Stat = {
 	prefix?: string;
 	suffix: string;
 	label: Text;
+	/** Hide the stat below the `md` breakpoint, where the grid has two columns. */
+	hideOnMobile?: boolean;
 };
 export type Feature = { icon: IconName; title: Text; text: Text };
 export type MapCity = LatLon & { name: Text; labelSide?: 'left' | 'right' };
 
-/** Headline figures. Placeholder values: replace with real, verifiable numbers before launch. */
+/** Headline figures. */
 export const stats: Stat[] = [
-	{ value: 3.5, decimals: 1, suffix: 'bn+', label: m.stat_reach },
-	{ value: 400, suffix: '+', label: m.stat_partners },
-	{ value: 140, suffix: '+', label: m.stat_countries },
-	{ value: 250, suffix: 'k', label: m.stat_transactions },
-	{ value: 600, suffix: '+', label: m.stat_operators },
-	{ value: 18, suffix: '%', label: m.stat_roi }
+	{ value: 3, suffix: 'bn+', label: m.stat_reach },
+	{ value: 2800, suffix: '+', label: m.stat_partners },
+	{ value: 190, suffix: '', label: m.stat_countries, hideOnMobile: true },
+	{ value: 1500, suffix: '+', label: m.stat_transactions },
+	{ value: 250, suffix: '+', label: m.stat_operators }
 ];
 
 export const products: Feature[] = [

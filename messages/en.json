@@ -31,12 +31,11 @@
 	"hero_visual_balance": "Account balance",
 
 	"stats_heading": "Airbat in numbers",
-	"stat_reach": "Mobile subscribers within reach",
-	"stat_partners": "Business partners",
-	"stat_countries": "Countries covered",
-	"stat_transactions": "Transactions per day",
-	"stat_operators": "Connected mobile operators",
-	"stat_roi": "Average uplift in partner margin",
+	"stat_reach": "Potential audience",
+	"stat_partners": "Partners",
+	"stat_countries": "Countries",
+	"stat_transactions": "Daily transactions",
+	"stat_operators": "Mobile service providers",
 
 	"products_eyebrow": "Products",
 	"products_title": "Everything prepaid, from a single catalogue",

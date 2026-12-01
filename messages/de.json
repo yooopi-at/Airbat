@@ -31,12 +31,11 @@
 	"hero_visual_balance": "Kontoguthaben",
 
 	"stats_heading": "Airbat in Zahlen",
-	"stat_reach": "Erreichbare Mobilfunkkund:innen",
-	"stat_partners": "Geschäftspartner",
-	"stat_countries": "Abgedeckte Länder",
-	"stat_transactions": "Transaktionen pro Tag",
-	"stat_operators": "Angebundene Netzbetreiber",
-	"stat_roi": "Durchschnittlich mehr Partnermarge",
+	"stat_reach": "Potenzielle Reichweite",
+	"stat_partners": "Partner",
+	"stat_countries": "Länder",
+	"stat_transactions": "Tägliche Transaktionen",
+	"stat_operators": "Mobilfunkanbieter",
 
 	"products_eyebrow": "Produkte",
 	"products_title": "Alles rund um Prepaid aus einem Katalog",
