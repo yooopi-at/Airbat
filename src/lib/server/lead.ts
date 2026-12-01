@@ -96,9 +96,11 @@ export function parseLead(formData: FormData): ParseResult<Lead, LeadField> {
 	const companyError = checkSingleLine(values.company, MAX_LENGTH.company);
 	if (companyError) errors.company = companyError;
 
-	const phoneError =
-		checkSingleLine(values.phone, MAX_LENGTH.phone) ??
-		(PHONE_PATTERN.test(values.phone) ? undefined : 'phone');
+	// Phone is optional, but must be valid when given.
+	const phoneError = values.phone
+		? (checkSingleLine(values.phone, MAX_LENGTH.phone) ??
+			(PHONE_PATTERN.test(values.phone) ? undefined : 'phone'))
+		: undefined;
 	if (phoneError) errors.phone = phoneError;
 
 	if (values.message.length > MAX_LENGTH.message) errors.message = 'too_long';

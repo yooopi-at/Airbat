@@ -143,6 +143,7 @@
 	"signup_sales_text": "Unser Vertriebsteam stellt Ihnen die Plattform gerne vor.",
 
 	"form_title": "Ihre Angaben",
+	"form_required_note": "Mit Sternchen markierte Felder sind Pflichtfelder.",
 	"form_turnover": "Erwartetes Monatsvolumen",
 	"turnover_lt10": "Unter 10.000 €",
 	"turnover_10_25": "10.000–25.000 €",

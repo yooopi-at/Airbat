@@ -66,7 +66,7 @@ export function sendLead(lead: Lead, source: LeadSource): Promise<boolean> {
 		`Name: ${lead.name}`,
 		`Email: ${lead.email}`,
 		`Company: ${lead.company}`,
-		`Phone: ${lead.phone}`,
+		`Phone: ${lead.phone || '(none)'}`,
 		'',
 		'Message:',
 		lead.message || '(none)'

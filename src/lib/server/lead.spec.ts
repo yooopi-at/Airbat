@@ -44,7 +44,11 @@ describe('parseLead', () => {
 		expect(parseLead(formData({ ...valid, message: '' })).status).toBe('valid');
 	});
 
-	it.each(['name', 'email', 'company', 'phone'] as const)('requires %s', (field) => {
+	it('allows an empty phone number', () => {
+		expect(parseLead(formData(without('phone'))).status).toBe('valid');
+	});
+
+	it.each(['name', 'email', 'company'] as const)('requires %s', (field) => {
 		const result = parseLead(formData(without(field)));
 		expect(result.status).toBe('invalid');
 		if (result.status === 'invalid') expect(result.errors[field]).toBe('required');

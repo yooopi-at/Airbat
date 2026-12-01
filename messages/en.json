@@ -143,6 +143,7 @@
 	"signup_sales_text": "Our sales team is happy to walk you through the platform.",
 
 	"form_title": "Send us your details",
+	"form_required_note": "Fields marked with an asterisk are required.",
 	"form_turnover": "Expected monthly volume",
 	"turnover_lt10": "Under €10k",
 	"turnover_10_25": "€10k – €25k",

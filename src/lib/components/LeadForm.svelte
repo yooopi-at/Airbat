@@ -36,6 +36,7 @@
 		type: 'text' | 'email' | 'tel';
 		autocomplete: 'name' | 'email' | 'organization' | 'tel';
 		maxlength: number;
+		optional?: boolean;
 	};
 
 	const textFields: TextField[] = [
@@ -48,7 +49,14 @@
 			autocomplete: 'organization',
 			maxlength: 160
 		},
-		{ name: 'phone', label: m.form_phone, type: 'tel', autocomplete: 'tel', maxlength: 30 }
+		{
+			name: 'phone',
+			label: m.form_phone,
+			type: 'tel',
+			autocomplete: 'tel',
+			maxlength: 30,
+			optional: true
+		}
 	];
 
 	function errorId(field: LeadField) {
@@ -58,6 +66,9 @@
 	const inputClass =
 		'mt-2 block w-full rounded-2xl border-0 bg-paper px-4 py-3 ring-1 ring-ink/10 focus:ring-2 focus:ring-primary aria-invalid:ring-red-500';
 </script>
+
+<!-- Visual cue only: the inputs carry `required`, which screen readers announce. -->
+{#snippet requiredMark()}<span class="text-red-600" aria-hidden="true"> *</span>{/snippet}
 
 <div class="rounded-[2rem] bg-white p-6 shadow-sm ring-1 ring-ink/5 sm:p-10">
 	{#if form?.success}
@@ -70,6 +81,10 @@
 		</div>
 	{:else}
 		<h2 class="text-2xl font-semibold">{m.form_title()}</h2>
+		<p class="mt-2 text-sm text-slate">
+			<span class="text-red-600" aria-hidden="true">*</span>
+			{m.form_required_note()}
+		</p>
 
 		{#if form?.sendFailed}
 			<p role="alert" class="mt-6 rounded-2xl bg-red-50 p-4 text-sm text-red-700">
@@ -94,7 +109,7 @@
 			}}
 		>
 			<fieldset aria-describedby={errors.turnover ? errorId('turnover') : undefined}>
-				<legend class="text-sm font-medium">{m.form_turnover()}</legend>
+				<legend class="text-sm font-medium">{m.form_turnover()}{@render requiredMark()}</legend>
 				<div class="mt-3 flex flex-wrap gap-2">
 					{#each turnoverOptions as option (option)}
 						<label class="cursor-pointer">
@@ -125,14 +140,16 @@
 				{#each textFields as field (field.name)}
 					{@const error = errors[field.name]}
 					<div>
-						<label for="lead-{field.name}" class="text-sm font-medium">{field.label()}</label>
+						<label for="lead-{field.name}" class="text-sm font-medium"
+							>{field.label()}{#if !field.optional}{@render requiredMark()}{/if}</label
+						>
 						<input
 							id="lead-{field.name}"
 							name={field.name}
 							type={field.type}
 							autocomplete={field.autocomplete}
 							maxlength={field.maxlength}
-							required
+							required={!field.optional}
 							value={values[field.name] ?? ''}
 							aria-invalid={error ? 'true' : undefined}
 							aria-describedby={error ? errorId(field.name) : undefined}
@@ -183,6 +200,7 @@
 						>
 							{m.form_consent_link()}</a
 						>.
+						{@render requiredMark()}
 					</span>
 				</label>
 				{#if errors.consent}
