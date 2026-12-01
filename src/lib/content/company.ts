@@ -10,6 +10,7 @@ export const company = {
 	city: 'Praha 3',
 	country: 'Tschechien',
 	email: 'office@airbatsro.com',
+	website: 'airbatsro.com',
 	/** Company ID (IČO). */
 	companyId: '30236631',
 	registerNumber: 'C 459371',

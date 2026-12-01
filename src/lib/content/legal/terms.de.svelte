@@ -94,7 +94,7 @@
 	];
 </script>
 
-<p>{m.legal_updated({ date: '[Datum]' })}</p>
+<p>{m.legal_updated({ date: '1. Dezember 2026' })}</p>
 
 {#each sections as section, index (section.title)}
 	<h2>{index + 1}. {section.title}</h2>

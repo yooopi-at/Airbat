@@ -3,7 +3,7 @@
 	import { m } from '#lib/paraglide/messages.js';
 </script>
 
-<p>{m.legal_updated({ date: '[Datum]' })}</p>
+<p>{m.legal_updated({ date: '1. Dezember 2026' })}</p>
 
 <p>
 	Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Diese Erklärung beschreibt, welche Daten
