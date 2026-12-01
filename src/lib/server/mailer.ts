@@ -22,6 +22,24 @@ function getTransporter(): Transporter {
 	return transporter;
 }
 
+/** Summarises a send failure without personal data, e.g. `code=EAUTH responseCode=535 command=AUTH PLAIN`. */
+function describeError(error: unknown): string {
+	if (!(error instanceof Error)) return 'unknown';
+	if (error.message.startsWith('Missing environment variable')) return error.message;
+	const { code, responseCode, command } = error as Error & {
+		code?: string;
+		responseCode?: number;
+		command?: string;
+	};
+	const parts = [
+		code && `code=${code}`,
+		responseCode && `responseCode=${responseCode}`,
+		// Strip any address that follows the verb, e.g. "RCPT TO:<x@y>".
+		command && `command=${command.replace(/[:<].*$/, '').trim()}`
+	].filter(Boolean);
+	return parts.length > 0 ? parts.join(' ') : error.name;
+}
+
 async function send(subject: string, text: string, replyTo?: string): Promise<boolean> {
 	try {
 		await getTransporter().sendMail({
@@ -33,9 +51,9 @@ async function send(subject: string, text: string, replyTo?: string): Promise<bo
 		});
 		return true;
 	} catch (error) {
-		// Never log form contents or addresses (personal data), only the failure itself.
-		const reason = error instanceof Error ? error.name : 'unknown';
-		console.error(`[mailer] failed to send "${subject}" (${reason})`);
+		// Never log form contents or addresses (personal data). SMTP error messages can echo
+		// addresses, so only log nodemailer's diagnostic fields, plus our own config errors.
+		console.error(`[mailer] failed to send "${subject}" (${describeError(error)})`);
 		return false;
 	}
 }
