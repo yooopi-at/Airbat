@@ -17,16 +17,13 @@
 
 <h2>Kontakt</h2>
 <p>
-	Telefon: <a href="tel:{company.phoneE164}">{company.phone}</a><br />
 	E-Mail: <a href="mailto:{company.email}">{company.email}</a>
 </p>
 
 <h2>Unternehmensangaben</h2>
 <ul>
-	<li>Geschäftsführung: {company.managingDirector}</li>
-	<li>Firmenbuchnummer: {company.registerNumber}</li>
-	<li>Firmenbuchgericht: {company.registerCourt}</li>
-	<li>UID-Nummer: {company.vatId}</li>
+	<li>Identifikationsnummer (IČO): {company.companyId}</li>
+	<li>Handelsregister: {company.registerNumber}, {company.registerCourt}</li>
 	<li>Unternehmensgegenstand: Großhandel mit Prepaid-Telekommunikations- und Digitalprodukten</li>
 	<li>Aufsichtsbehörde / Kammerzugehörigkeit: [zu ergänzen]</li>
 </ul>

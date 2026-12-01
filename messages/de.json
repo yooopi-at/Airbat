@@ -116,9 +116,9 @@
 	"cta_point_1": "Eine feste Ansprechperson vom ersten Gespräch bis zum Go-live",
 	"cta_point_2": "Preise abgestimmt auf Ihr Volumen und Ihre Märkte",
 	"cta_point_3": "Technische Unterstützung beim Onboarding inklusive",
-	"cta_button": "Vertrieb kontaktieren",
-	"cta_contact_label": "Ihre Ansprechperson",
-	"cta_contact_role": "Leitung Vertrieb",
+	"cta_button": "Geschäftskonto beantragen",
+	"cta_signup_title": "Bereit für den Start?",
+	"cta_signup_text": "Beantragen Sie ein Geschäftskonto, und wir begleiten Sie durch das Onboarding.",
 
 	"carousel_prev": "Zurück",
 	"carousel_next": "Weiter",
@@ -130,7 +130,6 @@
 	"contact_title": "Sprechen wir",
 	"contact_text": "Fragen zu Produkten, Preisen oder Integration? Schreiben Sie uns, und die richtige Person meldet sich bei Ihnen.",
 	"contact_details_title": "Direkter Kontakt",
-	"contact_phone": "Telefon",
 	"contact_email": "E-Mail",
 	"contact_address": "Adresse",
 

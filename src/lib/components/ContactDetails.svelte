@@ -9,15 +9,6 @@
 <dl class="space-y-6">
 	<div class="flex gap-4">
 		<dt class="grid size-11 shrink-0 place-items-center rounded-2xl bg-ink text-lime">
-			<Icon name="phone" class="size-5" />
-			<span class="sr-only">{m.contact_phone()}</span>
-		</dt>
-		<dd class="self-center">
-			<a href="tel:{company.phoneE164}" class="font-medium hover:text-primary">{company.phone}</a>
-		</dd>
-	</div>
-	<div class="flex gap-4">
-		<dt class="grid size-11 shrink-0 place-items-center rounded-2xl bg-ink text-lime">
 			<Icon name="mail" class="size-5" />
 			<span class="sr-only">{m.contact_email()}</span>
 		</dt>

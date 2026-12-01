@@ -36,10 +36,10 @@ Single tests:
 **Code layout:**
 
 - `src/lib/content/`: copy-adjacent data (`home.ts`, `company.ts` for company master data, `lead.ts` for shared form types) and long legal texts as `legal/{imprint,privacy,terms}.{en,de}.svelte`.
-- `src/lib/server/`: form validation (`lead.ts`), mailer (`mailer.ts`, nodemailer over SMTP), shared lead form action (`lead-action.ts`). Never log form contents (personal data).
+- `src/lib/server/`: form validation (`lead.ts`), mailer (`mailer.ts`, nodemailer over SMTP), shared lead form action (`lead-action.ts`).
 - `src/lib/components/`: shared UI; `home/` holds the homepage sections, `layout/` the header, footer and nav data.
 
-**Environment variables:** declared in `src/env.ts` with `defineEnvVars` and imported from `$app/env/private` (`$env/dynamic/private` does not exist in SvelteKit 3). Keep `.env.example` in sync.
+**Environment variables:** declared in `src/env.ts` with `defineEnvVars` and imported from `$app/env/private` (`$env/dynamic/private` does not exist in SvelteKit 3).
 
 **Testing is split into two Vitest projects** (see `vite.config.ts`), selected by filename:
 

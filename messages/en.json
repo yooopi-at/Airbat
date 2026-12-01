@@ -116,9 +116,9 @@
 	"cta_point_1": "A dedicated contact from first call to go-live",
 	"cta_point_2": "Pricing based on your volume and markets",
 	"cta_point_3": "Technical onboarding support included",
-	"cta_button": "Contact sales",
-	"cta_contact_label": "Your contact",
-	"cta_contact_role": "Head of Sales",
+	"cta_button": "Apply for an account",
+	"cta_signup_title": "Ready to get started?",
+	"cta_signup_text": "Apply for a business account and we'll guide you through onboarding.",
 
 	"carousel_prev": "Previous",
 	"carousel_next": "Next",
@@ -130,7 +130,6 @@
 	"contact_title": "Let's talk",
 	"contact_text": "Questions about products, pricing or integration? Send us a message and the right person will get back to you.",
 	"contact_details_title": "Reach us directly",
-	"contact_phone": "Phone",
 	"contact_email": "Email",
 	"contact_address": "Address",
 

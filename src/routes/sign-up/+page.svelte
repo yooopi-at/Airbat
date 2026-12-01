@@ -3,7 +3,6 @@
 	import Icon from '#lib/components/Icon.svelte';
 	import LeadForm from '#lib/components/LeadForm.svelte';
 	import PageHero from '#lib/components/PageHero.svelte';
-	import { company } from '#lib/content/company.ts';
 	import { resolve } from '$app/paths';
 	import { localePath } from '#lib/i18n.ts';
 	import { m } from '#lib/paraglide/messages.js';
@@ -38,7 +37,7 @@
 		<div>
 			<h2 class="text-xl font-semibold">{m.signup_sales_title()}</h2>
 			<p class="mt-2 mb-8 text-slate">{m.signup_sales_text()}</p>
-			<ContactDetails email={company.salesEmail} />
+			<ContactDetails />
 		</div>
 	</aside>
 	<LeadForm {form} />

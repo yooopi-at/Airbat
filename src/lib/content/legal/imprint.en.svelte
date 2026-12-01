@@ -17,16 +17,13 @@
 
 <h2>Contact</h2>
 <p>
-	Phone: <a href="tel:{company.phoneE164}">{company.phone}</a><br />
 	Email: <a href="mailto:{company.email}">{company.email}</a>
 </p>
 
 <h2>Company details</h2>
 <ul>
-	<li>Managing director: {company.managingDirector}</li>
-	<li>Company register number: {company.registerNumber}</li>
-	<li>Register court: {company.registerCourt}</li>
-	<li>VAT ID: {company.vatId}</li>
+	<li>Company ID (IČO): {company.companyId}</li>
+	<li>Commercial register: {company.registerNumber}, {company.registerCourt}</li>
 	<li>
 		Business purpose: wholesale distribution of prepaid telecommunication and digital products
 	</li>
