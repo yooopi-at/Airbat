@@ -7,7 +7,7 @@
 	import { m } from '#lib/paraglide/messages.js';
 </script>
 
-<section aria-labelledby="cta-title" class="bg-paper px-4 pb-20 sm:px-6 lg:px-8 lg:pb-28">
+<section aria-labelledby="cta-title" class="bg-paper px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
 	<div
 		class="relative isolate mx-auto max-w-7xl overflow-hidden rounded-[2.5rem] bg-primary px-6 py-16 text-white sm:px-12 lg:flex lg:items-center lg:justify-between lg:gap-12 lg:px-16"
 	>
