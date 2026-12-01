@@ -56,11 +56,3 @@ export function sendLead(lead: Lead, source: LeadSource): Promise<boolean> {
 
 	return send(`New lead via website (${source})`, body, lead.email);
 }
-
-/** Notifies the team about a newsletter sign-up. */
-export function sendNewsletterSignup(email: string): Promise<boolean> {
-	return send(
-		'New newsletter sign-up via website',
-		`Email: ${email}\nConsent given at: ${new Date().toISOString()}`
-	);
-}

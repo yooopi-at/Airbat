@@ -115,21 +115,3 @@ export function parseLead(formData: FormData): ParseResult<Lead, LeadField> {
 
 	return { status: 'valid', data: { ...values, turnover: values.turnover } };
 }
-
-/** Validates the footer newsletter form. */
-export function parseNewsletter(
-	formData: FormData
-): ParseResult<{ email: string }, 'email' | 'consent'> {
-	if (isSpam(formData)) return { status: 'spam' };
-
-	const email = text(formData, 'email');
-	const errors: Partial<Record<'email' | 'consent', FieldError>> = {};
-	const emailError = checkEmail(email);
-	if (emailError) errors.email = emailError;
-	if (formData.get('consent') !== 'on') errors.consent = 'consent';
-
-	if (Object.keys(errors).length > 0) {
-		return { status: 'invalid', errors, values: { email: email.slice(0, MAX_LENGTH.email) } };
-	}
-	return { status: 'valid', data: { email } };
-}

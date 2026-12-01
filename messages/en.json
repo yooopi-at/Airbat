@@ -172,15 +172,6 @@
 	"error_consent": "Please confirm to continue.",
 	"error_phone": "Please enter a valid phone number.",
 
-	"newsletter_title": "Stay in the loop",
-	"newsletter_text": "Product news, market coverage updates and practical guides, a few times a year.",
-	"newsletter_email": "Email address",
-	"newsletter_consent": "I'd like to receive the Airbat newsletter and can unsubscribe at any time.",
-	"newsletter_submit": "Subscribe",
-	"newsletter_success": "Thanks for subscribing!",
-	"newsletter_meta_title": "Newsletter – Airbat",
-	"newsletter_back": "Back to the homepage",
-
 	"footer_nav_title": "Explore",
 	"footer_legal_title": "Legal",
 	"footer_location": "Prague, Czechia",

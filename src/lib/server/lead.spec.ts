@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { HONEYPOT_FIELD } from '#lib/content/lead.ts';
-import { parseLead, parseNewsletter } from './lead.ts';
+import { parseLead } from './lead.ts';
 
 const valid = {
 	turnover: '10_25',
@@ -92,28 +92,5 @@ describe('parseLead', () => {
 
 	it('flags submissions with the honeypot filled as spam', () => {
 		expect(parseLead(formData({ ...valid, [HONEYPOT_FIELD]: 'http://spam' })).status).toBe('spam');
-	});
-});
-
-describe('parseNewsletter', () => {
-	it('accepts a valid email with consent', () => {
-		expect(parseNewsletter(formData({ email: 'jane@example.com', consent: 'on' }))).toEqual({
-			status: 'valid',
-			data: { email: 'jane@example.com' }
-		});
-	});
-
-	it('requires a valid email and consent', () => {
-		const result = parseNewsletter(formData({ email: 'nope' }));
-		expect(result.status === 'invalid' && result.errors).toEqual({
-			email: 'email',
-			consent: 'consent'
-		});
-	});
-
-	it('flags the honeypot as spam', () => {
-		expect(
-			parseNewsletter(formData({ email: 'a@b.co', consent: 'on', [HONEYPOT_FIELD]: 'x' })).status
-		).toBe('spam');
 	});
 });

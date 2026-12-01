@@ -5,7 +5,6 @@
 	import type { PathnameWithSearchOrHash } from '$app/types';
 	import { localePath } from '#lib/i18n.ts';
 	import { m } from '#lib/paraglide/messages.js';
-	import NewsletterForm from './NewsletterForm.svelte';
 	import { legalItems, navItems } from './nav.ts';
 
 	const year = new Date().getFullYear();
@@ -16,9 +15,6 @@
 		<div class="grid grid-cols-1 gap-12 lg:grid-cols-[1.4fr_1fr_1fr]">
 			<div>
 				<Logo />
-				<h2 class="mt-8 text-2xl font-semibold">{m.newsletter_title()}</h2>
-				<p class="mt-2 max-w-md text-paper/70">{m.newsletter_text()}</p>
-				<NewsletterForm />
 			</div>
 
 			<nav aria-labelledby="footer-nav-title">

@@ -29,10 +29,6 @@
 		erwartetes Volumen und Ihre Nachricht, zur Beantwortung Ihrer Anfrage und Anbahnung einer Geschäftsbeziehung
 		(Art. 6 Abs. 1 lit. b und a DSGVO).
 	</li>
-	<li>
-		<strong>Newsletter:</strong> Ihre E-Mail-Adresse auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit.
-		a DSGVO).
-	</li>
 </ul>
 
 <h2>3. Empfänger und Auftragsverarbeiter</h2>
@@ -47,7 +43,7 @@
 <p>
 	Anfragen speichern wir, solange es für ihre Bearbeitung erforderlich ist, sowie für gesetzliche
 	Aufbewahrungsfristen (z. B. sieben Jahre für Geschäftskorrespondenz nach österreichischem Recht).
-	Newsletter-Daten bis zur Abmeldung. Server-Logfiles werden nach [x] Tagen gelöscht.
+	Server-Logfiles werden nach [x] Tagen gelöscht.
 </p>
 
 <h2>5. Cookies und Analyse</h2>

@@ -29,9 +29,6 @@
 		and your message, used to answer your request and prepare a business relationship (Art. 6(1)(b) and
 		(a) GDPR).
 	</li>
-	<li>
-		<strong>Newsletter:</strong> your email address, based on your consent (Art. 6(1)(a) GDPR).
-	</li>
 </ul>
 
 <h2>3. Recipients and processors</h2>
@@ -44,8 +41,8 @@
 <h2>4. Retention</h2>
 <p>
 	We keep enquiries for as long as needed to handle them and for any statutory retention periods
-	(e.g. seven years for business correspondence under Austrian law). Newsletter data is kept until
-	you unsubscribe. Server logs are deleted after [x] days.
+	(e.g. seven years for business correspondence under Austrian law). Server logs are deleted after
+	[x] days.
 </p>
 
 <h2>5. Cookies and analytics</h2>

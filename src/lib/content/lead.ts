@@ -1,4 +1,4 @@
-/** Shared (client + server) definitions for the lead and newsletter forms. */
+/** Shared (client + server) definitions for the lead forms. */
 
 export const turnoverOptions = ['lt10', '10_25', '25_50', '50_100', 'gt100'] as const;
 export type TurnoverOption = (typeof turnoverOptions)[number];
@@ -28,14 +28,5 @@ export type LeadActionData =
 			success?: false;
 			errors?: Partial<Record<LeadField, FieldError>>;
 			values?: Partial<Record<LeadField, string>>;
-			sendFailed?: boolean;
-	  };
-
-export type NewsletterActionData =
-	| { success: true }
-	| {
-			success?: false;
-			errors?: Partial<Record<'email' | 'consent', FieldError>>;
-			email?: string;
 			sendFailed?: boolean;
 	  };
