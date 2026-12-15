@@ -173,14 +173,13 @@
 <h2>6. Ihre Anweisungen</h2>
 <p>
 	Sie stellen sicher, dass alle Anweisungen, die Sie der {name} über die Anwendung erteilen, richtig,
-	vollständig und wahrheitsgemäß sind. Insbesondere muss die Mobilfunknummer oder die mit einem dauerhaften
-	Nauta-Zugangskonto verknüpfte E-Mail-Adresse, der eine Aufladung gutgeschrieben werden soll, korrekt
-	angegeben werden. Sie stellen sicher, dass Anweisungen, die Ihnen zur Bestätigung angezeigt werden,
-	korrekt, richtig und wahrheitsgemäß sind. Alle bestätigten Anweisungen sind endgültig und für Sie verbindlich.
-	Die {name} und/oder ihre Dienstleister haften nicht für die Folgen unrichtiger, ungenauer oder falscher
-	Angaben durch Sie. Sie allein sind verantwortlich für alle Folgen, die sich daraus ergeben, dass Sie
-	keine korrekten, richtigen und wahrheitsgemäßen Angaben machen oder ungenaue Angaben nicht vor der endgültigen
-	Bestätigung korrigieren.
+	vollständig und wahrheitsgemäß sind. Insbesondere muss die Mobilfunknummer, der eine Aufladung gutgeschrieben
+	werden soll, korrekt angegeben werden. Sie stellen sicher, dass Anweisungen, die Ihnen zur Bestätigung
+	angezeigt werden, korrekt, richtig und wahrheitsgemäß sind. Alle bestätigten Anweisungen sind endgültig
+	und für Sie verbindlich. Die {name} und/oder ihre Dienstleister haften nicht für die Folgen unrichtiger,
+	ungenauer oder falscher Angaben durch Sie. Sie allein sind verantwortlich für alle Folgen, die sich
+	daraus ergeben, dass Sie keine korrekten, richtigen und wahrheitsgemäßen Angaben machen oder ungenaue
+	Angaben nicht vor der endgültigen Bestätigung korrigieren.
 </p>
 
 <h2>7. Transaktionen mit Ihrem gewählten Zahlungsmittel</h2>

@@ -157,13 +157,13 @@
 <h2>6. Your Instructions</h2>
 <p>
 	You shall ensure that all instructions provided to {name} through the Application are accurate, complete
-	and true. In particular, the mobile phone number or email associated to a permanent Nauta access account,
-	to which any Top-up is to be credited must be correctly identified. You shall ensure that any instructions
-	which are relayed back for confirmation are correct, accurate and true. All confirmed instructions are
-	final and binding upon you. {name} and/or its service providers shall bear no liability or consequences
-	related to the provision of incorrect, inaccurate or false information by you. You are solely responsible
-	for any consequences related to the failure to provide correct, accurate and true information or the
-	failure to correct such inaccurate information prior to final confirmation.
+	and true. In particular, the mobile phone number to which any Top-up is to be credited must be correctly
+	identified. You shall ensure that any instructions which are relayed back for confirmation are correct,
+	accurate and true. All confirmed instructions are final and binding upon you. {name} and/or its service
+	providers shall bear no liability or consequences related to the provision of incorrect, inaccurate
+	or false information by you. You are solely responsible for any consequences related to the failure
+	to provide correct, accurate and true information or the failure to correct such inaccurate information
+	prior to final confirmation.
 </p>
 
 <h2>7. Transactions Using Your Chosen Payment Method</h2>
