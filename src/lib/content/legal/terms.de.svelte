@@ -161,9 +161,17 @@
 	zu bestätigen.
 </p>
 <p>
-	Sie nehmen zur Kenntnis, dass Sie Ihr Recht, die Leistungen zu widerrufen, verlieren, sobald diese
-	von der {name} vollständig erbracht wurden. Dementsprechend haben Sie kein Recht auf Erstattung nach
-	den European Union (Consumer Information, Cancellation and Other Rights) Regulations 2013. Bitte beachten
+	Wenn Sie als Verbraucher:in handeln, können Sie von einem über die Anwendungen geschlossenen
+	Vertrag innerhalb von vierzehn (14) Tagen nach Vertragsschluss ohne Angabe von Gründen gemäß §
+	1829 Abs. 1 des Gesetzes Nr. 89/2012 Slg., Bürgerliches Gesetzbuch, in der jeweils geltenden
+	Fassung, zurücktreten. Mit der Bestätigung Ihrer Bestellung verlangen Sie ausdrücklich, dass die {name}
+	vor Ablauf der Rücktrittsfrist sofort mit der Erbringung der Leistungen beginnt, und bestätigen, dass
+	Ihnen bekannt ist, dass Sie Ihr Rücktrittsrecht verlieren, sobald die Leistungen vollständig erbracht
+	wurden. Da eine Aufladung oder ein Gutschein sofort zugestellt wird und unmittelbar genutzt werden kann,
+	sind die Leistungen mit der Zustellung vollständig erbracht, und Sie haben gemäß § 1837 Buchst. a des
+	Bürgerlichen Gesetzbuchs kein Recht, vom Vertrag zurückzutreten oder eine Erstattung zu verlangen. Treten
+	Sie nach Beginn, aber vor Abschluss der Leistungserbringung zurück, zahlen Sie der {name} einen Betrag,
+	der den bis zu Ihrer Mitteilung über den Rücktritt erbrachten Leistungen entspricht. Bitte beachten
 	Sie, dass die Anwendungen die Anzahl und den Wert der Produkte begrenzen, die gekauft oder empfangen
 	werden können, auch innerhalb eines bestimmten Zeitraums (z. B. täglich, wöchentlich, monatlich). Weitere
 	Begrenzungen und Ausschlüsse in Bezug auf die Nutzung der Anwendungen und den Kauf von Produkten können

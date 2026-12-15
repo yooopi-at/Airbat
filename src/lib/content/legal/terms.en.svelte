@@ -146,12 +146,19 @@
 	entered are correct.
 </p>
 <p>
-	You acknowledge that you will lose the right to cancel the Services once they have been fully
-	performed by {name}. Accordingly, you will have no right to request a refund under the European
-	Union (Consumer Information, Cancellation and Other Rights) Regulations 2013. Please note that the
-	Applications limit the number and value of Products that can be purchased or received, including
-	over a specific time period (e.g. daily, weekly, monthly). Other limits and exclusions related to
-	the use of the Applications and the purchase of Products may be applicable from time to time.
+	Where you act as a consumer, you may withdraw from a contract concluded through the Applications
+	within fourteen (14) days of its conclusion without giving any reason, in accordance with Section
+	1829(1) of Act No. 89/2012 Coll., the Civil Code, as amended. By confirming your order, you
+	expressly request that {name} begin providing the Services immediately, before the withdrawal period
+	has expired, and you confirm that you are aware that you lose your right of withdrawal once the Services
+	have been fully performed. As a Top-up or Voucher is delivered immediately and can be used at once,
+	the Services are fully performed upon delivery and you will have no right to withdraw from the contract
+	or to request a refund, pursuant to Section 1837(a) of the Civil Code. If you withdraw after performance
+	has begun but before it has been completed, you shall pay {name} an amount proportionate to the Services
+	provided up to the time you notify us of your withdrawal. Please note that the Applications limit the
+	number and value of Products that can be purchased or received, including over a specific time period
+	(e.g. daily, weekly, monthly). Other limits and exclusions related to the use of the Applications and
+	the purchase of Products may be applicable from time to time.
 </p>
 
 <h2>6. Your Instructions</h2>
