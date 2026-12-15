@@ -446,11 +446,11 @@
 
 <h2>22. Governing Law</h2>
 <p>
-	This Agreement, the Applications and the provision of Services will be governed by the laws of
-	Austria. If any claim or dispute arises from, out of or in connection with this Agreement and/or
-	your use of the Applications or any Services, you agree that the courts of Austria will have
-	exclusive jurisdiction over all such claims or disputes, without prejudice to your rights under
-	applicable legislation.
+	This Agreement, the Applications and the provision of Services will be governed by the laws of the
+	Czech Republic. If any claim or dispute arises from, out of or in connection with this Agreement
+	and/or your use of the Applications or any Services, you agree that the courts of the Czech
+	Republic will have exclusive jurisdiction over all such claims or disputes, without prejudice to
+	your rights under applicable legislation.
 </p>
 
 <h2>23. Severability</h2>

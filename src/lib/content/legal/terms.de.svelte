@@ -483,11 +483,11 @@
 
 <h2>22. Anwendbares Recht</h2>
 <p>
-	Diese Vereinbarung, die Anwendungen und die Erbringung der Leistungen unterliegen dem Recht
-	Österreichs. Ergibt sich ein Anspruch oder eine Streitigkeit aus oder im Zusammenhang mit dieser
-	Vereinbarung und/oder Ihrer Nutzung der Anwendungen oder von Leistungen, erklären Sie sich damit
-	einverstanden, dass die Gerichte Österreichs für alle solchen Ansprüche oder Streitigkeiten
-	ausschließlich zuständig sind, unbeschadet Ihrer Rechte nach geltendem Recht.
+	Diese Vereinbarung, die Anwendungen und die Erbringung der Leistungen unterliegen dem Recht der
+	Tschechischen Republik. Ergibt sich ein Anspruch oder eine Streitigkeit aus oder im Zusammenhang
+	mit dieser Vereinbarung und/oder Ihrer Nutzung der Anwendungen oder von Leistungen, erklären Sie
+	sich damit einverstanden, dass die Gerichte der Tschechischen Republik für alle solchen Ansprüche
+	oder Streitigkeiten ausschließlich zuständig sind, unbeschadet Ihrer Rechte nach geltendem Recht.
 </p>
 
 <h2>23. Salvatorische Klausel</h2>
