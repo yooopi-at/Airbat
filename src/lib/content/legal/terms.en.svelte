@@ -476,6 +476,16 @@
 	hours a day, 365 days a year using one of the options below.
 </p>
 <p>
+	Consumers may also refer disputes to the competent out-of-court dispute resolution body, Česká
+	obchodní inspekce, ADR department, Gorazdova 1969/24, 120 00 Praha 2 (<a
+		href="https://adr.coi.gov.cz"
+		rel="noopener">adr.coi.gov.cz</a
+	>), or find further options at
+	<a href="https://consumer-redress.ec.europa.eu" rel="noopener"
+		>https://consumer-redress.ec.europa.eu</a
+	>.
+</p>
+<p>
 	Phone: <a href="tel:{phone.e164}">{phone.display}</a><br />
 	Email: <a href="mailto:{company.email}">{company.email}</a>
 </p>

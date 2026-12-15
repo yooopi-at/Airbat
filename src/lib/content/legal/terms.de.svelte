@@ -514,6 +514,15 @@
 	die Uhr an 365 Tagen im Jahr über eine der folgenden Möglichkeiten.
 </p>
 <p>
+	Verbraucher:innen können Streitigkeiten zudem an die zuständige Stelle für außergerichtliche
+	Streitbeilegung richten: Česká obchodní inspekce, ADR-Abteilung, Gorazdova 1969/24, 120 00 Praha 2
+	(<a href="https://adr.coi.gov.cz" rel="noopener">adr.coi.gov.cz</a>). Weitere Möglichkeiten finden
+	Sie unter
+	<a href="https://consumer-redress.ec.europa.eu" rel="noopener"
+		>https://consumer-redress.ec.europa.eu</a
+	>.
+</p>
+<p>
 	Telefon: <a href="tel:{phone.e164}">{phone.display}</a><br />
 	E-Mail: <a href="mailto:{company.email}">{company.email}</a>
 </p>
